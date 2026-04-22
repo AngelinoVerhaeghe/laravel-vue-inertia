@@ -71,6 +71,7 @@ Without Sail, use `php artisan make:filament-user` instead—your PHP install mu
 - **Active-nav accent** — teal-50 / teal-700 in light, teal-900/30 / teal-300 in dark.
 - **Theme mode** — defaults to dark; the standard Filament sun/moon toggle in the user menu lets users switch.
 - **Navigation grouping** — all four blog resources (Posts / Categories / Tags / Images) sit under a single "Blog" sidebar group, with `modelLabel` / `pluralModelLabel` overridden so list pages and breadcrumbs read as plain "Posts" / "Categories" etc. rather than "Blog Posts".
+- **Tags list** — shows each tag's linked categories as accent-colored pills (same palette as the posts table) and filters by category (multi-select, preload) or "Uncategorized"; both filters apply instantly without an Apply button.
 - **Typography** — Tomorrow on Filament headings (Inter elsewhere) for continuity with the marketing site.
 
 The theme file is listed in `vite.config.ts`; run `npm run build` (or `npm run dev`) so assets stay in sync.
